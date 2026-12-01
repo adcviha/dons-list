@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T22:45:18.051113+00:00",
+  "last_updated": "2026-12-01T04:43:25.593084+00:00",
   "listings": [
     {
       "address": "Duncan",
@@ -13,7 +13,14 @@
       "size": "2 Bedroom",
       "price": "$600",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/vnggxSZRqzQtHA6hLSr3nf"
+      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/cqPbB7w3qewxnB8FkRECQk"
+    },
+    {
+      "address": "5 - 6901 Island Hwy W near Bowser Rd",
+      "size": "0 Bedroom",
+      "price": "$750",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/bowser-full-time-rv-site-in-bowser/a1KZawf7jofZRmuZnyxEBL"
     },
     {
       "address": "Wakesaih Ave near Bowen road",
@@ -48,7 +55,7 @@
       "size": "1 Bedroom",
       "price": "$975",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-1801-hallen-avenue-lotus-house/jTkLrMvbaQDbxVr7qcgbfT"
+      "link": "https://www.craigslist.org/view/d/nanaimo-1801-hallen-avenue-lotus-house/4WLstcdB5oSHjoQA6itN3s"
     },
     {
       "address": "Nanaimo",
@@ -58,13 +65,6 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-kennedy-street-studio/byzVi5rjr8bvJRHvV1UXa2"
     },
     {
-      "address": "North Nanaimo",
-      "size": "0 Bedroom",
-      "price": "$1,150",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-north-nanaimo-studio-suite/4gdyRn4f56c3i2BZx58phn"
-    },
-    {
       "address": "Sechelt",
       "size": "1 Bedroom",
       "price": "$1,150",
@@ -72,25 +72,11 @@
       "link": "https://www.craigslist.org/view/d/sechelt-one-bedroom-suite-for-rent/9F5sNXuNaHmJXXTFyouDpC"
     },
     {
-      "address": "Nanaimo, BC",
-      "size": "1 Bedroom",
-      "price": "$1,200",
+      "address": "North Nanaimo",
+      "size": "0 Bedroom",
+      "price": "$1,150",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-north-bedroom-character-home/fp3HiqzBnVHk6LztjThDYw"
-    },
-    {
-      "address": "Nanaimo, BC",
-      "size": "1 Bedroom",
-      "price": "$1,200",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-north-bright-bedroom-home/9vtj8jcfy1eHwCWBdeY86X"
-    },
-    {
-      "address": "Nanaimo, BC",
-      "size": "1 Bedroom",
-      "price": "$1,200",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-north-very-spacious-bedroom-home/exMtFdSmqp57qGPRGcvjqK"
+      "link": "https://www.craigslist.org/view/d/nanaimo-north-nanaimo-studio-suite/4gdyRn4f56c3i2BZx58phn"
     },
     {
       "address": "3500 block 10th Ave.",
@@ -98,6 +84,13 @@
       "price": "$1,200",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/port-alberni-updated-one-bedroom-duplex/e88CyEtDrZpQTTjoBkutyU"
+    },
+    {
+      "address": "264 McVickers St, Parksville, BC",
+      "size": "1 Bedroom",
+      "price": "$1,230",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/parksville-bed/kFQNi9x1z8Yq2XwJ6LJJvX"
     },
     {
       "address": "Nanaimo",
@@ -118,7 +111,7 @@
       "size": "1 Bedroom",
       "price": "$1,275",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-450-irwin-street-orca/qTptKUifZSxwhMUg6Bfia7"
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-450-irwin-street-orca/gJGfTYHUjJ7hWtUZEXHGqw"
     },
     {
       "address": "Port Alberni",
@@ -133,13 +126,6 @@
       "price": "$1,385",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-south-cozy-bedroom-suite-in/g4jgKW4GzPS6cvTc5ieiHT"
-    },
-    {
-      "address": "4111 Crosland Pl, Duncan, BC",
-      "size": "1 Bedroom",
-      "price": "$1,398",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-well-maintained-bed/cMpUpPgM5sjT4TiZJYayWc"
     },
     {
       "address": "620 Pine St",
@@ -167,7 +153,7 @@
       "size": "1 Bedroom",
       "price": "$1,425",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-901-island-highway-south-16/tYbnmhUT9L6R6LtwRxw7Gg"
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-901-island-highway-south/nwvCaWf68QoJNL6H2TJSB4"
     },
     {
       "address": "Youbou",
@@ -184,6 +170,20 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-3442b-littleford-rd/61xwfjNb5C8dAPCsE1gm5H"
     },
     {
+      "address": "10 Ashlar Ave, Nanaimo BC",
+      "size": "1 Bedroom",
+      "price": "$1,455",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-cutest-bed-den-townhome/atYQMmVvZM9rJHnrd4E7j1"
+    },
+    {
+      "address": "Nanaimo",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-fully-detached-private-bedroom/wRxXXWg987WzKc69PEqQCK"
+    },
+    {
       "address": "Ladysmith",
       "size": "2 Bedroom",
       "price": "$1,500",
@@ -196,13 +196,6 @@
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-house-shared-with/96iBADGj1UFWMrt9XRt4MF"
-    },
-    {
-      "address": "2556 Dingwall st",
-      "size": "2 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-updated-two-bedroom-apartment-on/bFRsjRPST3CJHUuuVpACp1"
     }
   ],
   "error": "",
