@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T16:33:42.800831+00:00",
+  "last_updated": "2026-12-04T22:02:35.365698+00:00",
   "listings": [
     {
       "address": "Duncan",
@@ -72,20 +72,6 @@
       "link": "https://www.craigslist.org/view/d/sechelt-one-bedroom-suite-for-rent/9F5sNXuNaHmJXXTFyouDpC"
     },
     {
-      "address": "North Nanaimo",
-      "size": "0 Bedroom",
-      "price": "$1,150",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-north-nanaimo-studio-suite/4gdyRn4f56c3i2BZx58phn"
-    },
-    {
-      "address": "3500 block 10th Ave.",
-      "size": "1 Bedroom",
-      "price": "$1,200",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/port-alberni-updated-one-bedroom-duplex/e88CyEtDrZpQTTjoBkutyU"
-    },
-    {
       "address": "Nanaimo",
       "size": "1 Bedroom",
       "price": "$1,234",
@@ -121,18 +107,18 @@
       "link": "https://www.craigslist.org/view/d/port-alberni-one-bedroom-suite-in-port/fLmfMaariyAEhDrGw7vbh1"
     },
     {
-      "address": "Nanaimo",
-      "size": "1 Bedroom",
-      "price": "$1,400",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-suite-in-central/x1jz6FHS9phB6AmymKHhgc"
-    },
-    {
       "address": "620 Pine St",
       "size": "1 Bedroom",
       "price": "$1,400",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-pet-friendly-bed-bath-with/vxqigWzWSeoB3RDQqStGWg"
+    },
+    {
+      "address": "Nanaimo",
+      "size": "1 Bedroom",
+      "price": "$1,400",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-suite-in-central/x1jz6FHS9phB6AmymKHhgc"
     },
     {
       "address": "gulfview dr near tiky way",
@@ -146,7 +132,7 @@
       "size": "1 Bedroom",
       "price": "$1,425",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-901-island-highway-south-16/tYbnmhUT9L6R6LtwRxw7Gg"
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-901-island-highway-south/nwvCaWf68QoJNL6H2TJSB4"
     },
     {
       "address": "Nanaimo",
@@ -168,6 +154,13 @@
       "price": "$1,450",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/youbou-bed-bath-d-newly-renovated/xsHVc8SFKgpEBiyds38p4H"
+    },
+    {
+      "address": "Lake Cowichan",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
     },
     {
       "address": "Nanaimo",
