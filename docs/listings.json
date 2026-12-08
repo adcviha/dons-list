@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T22:02:35.365698+00:00",
+  "last_updated": "2026-12-08T03:34:30.528413+00:00",
   "listings": [
     {
       "address": "Duncan",
@@ -30,32 +30,11 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-room-for-rent-near-viu/b4mFcC8eU44UR3VdtscVwq"
     },
     {
-      "address": "Nanaimo, BC, V9R 6P2",
-      "size": "1 Bedroom",
-      "price": "$900",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-spacious-suite-for-rent/v3wYDupiQy8zrvg2QFHMdj"
-    },
-    {
-      "address": "11th. Ave near China Creek",
-      "size": "1 Bedroom",
-      "price": "$900",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/port-alberni-tiny-cottage/spVfW9J5fWJxwhD5wVM3kf"
-    },
-    {
       "address": "643 Lambert Avenue",
       "size": "1 Bedroom",
       "price": "$975",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-south-643-lambert-avenue-jasper/171XHfx6MGLsfjCQUQansK"
-    },
-    {
-      "address": "1801 Hallen Avenue",
-      "size": "1 Bedroom",
-      "price": "$975",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-1801-hallen-avenue-lotus-house/jTkLrMvbaQDbxVr7qcgbfT"
     },
     {
       "address": "Nanaimo",
@@ -132,7 +111,7 @@
       "size": "1 Bedroom",
       "price": "$1,425",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-901-island-highway-south/nwvCaWf68QoJNL6H2TJSB4"
+      "link": "https://www.craigslist.org/view/d/nanoose-bay-901-island-highway-south-14/skRQRRjqGMij8TmGwmZw5V"
     },
     {
       "address": "Nanaimo",
@@ -140,6 +119,13 @@
       "price": "$1,430",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-newer-apts-in-suite-laundry/owktmrYhp9BMdaVF5S1ZGZ"
+    },
+    {
+      "address": "Nanaimo",
+      "size": "0 Bedroom",
+      "price": "$1,450",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-central-new-studio-suite/7v2GuU5PPHuA6jDEm1M1VH"
     },
     {
       "address": "Nanaimo",
@@ -156,20 +142,6 @@
       "link": "https://www.craigslist.org/view/d/youbou-bed-bath-d-newly-renovated/xsHVc8SFKgpEBiyds38p4H"
     },
     {
-      "address": "Lake Cowichan",
-      "size": "1 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
-    },
-    {
-      "address": "Nanaimo",
-      "size": "2 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-house-shared-with/96iBADGj1UFWMrt9XRt4MF"
-    },
-    {
       "address": "Nanaimo",
       "size": "1 Bedroom",
       "price": "$1,500",
@@ -182,6 +154,20 @@
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/ladysmith-bedroom-suite-seaview-manor/iMkXYd2Ki5PjD96KwW1RCL"
+    },
+    {
+      "address": "Lake Cowichan",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
+    },
+    {
+      "address": "Nanaimo",
+      "size": "2 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-house-shared-with/96iBADGj1UFWMrt9XRt4MF"
     }
   ],
   "error": "",
