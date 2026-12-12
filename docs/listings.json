@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T05:06:16.743740+00:00",
+  "last_updated": "2026-12-12T07:07:11.882477+00:00",
   "listings": [
     {
       "address": "Duncan",
@@ -44,6 +44,20 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-kennedy-street-studio/byzVi5rjr8bvJRHvV1UXa2"
     },
     {
+      "address": "285 Rosehill Street",
+      "size": "0 Bedroom",
+      "price": "$1,000",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-apartments-for-rent/2RZQbhPHsRhE789wnxmxBS"
+    },
+    {
+      "address": "901 Island Highway South",
+      "size": "0 Bedroom",
+      "price": "$1,150",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-901-island-highway-south/sN3zNS8Q7LRt4wQaiQqKnu"
+    },
+    {
       "address": "Sechelt",
       "size": "1 Bedroom",
       "price": "$1,150",
@@ -86,11 +100,11 @@
       "link": "https://www.craigslist.org/view/d/port-alberni-one-bedroom-suite-in-port/fLmfMaariyAEhDrGw7vbh1"
     },
     {
-      "address": "620 Pine St",
+      "address": "531 Selby St, Nanaimo",
       "size": "1 Bedroom",
-      "price": "$1,400",
+      "price": "$1,395",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-pet-friendly-bed-bath-with/vxqigWzWSeoB3RDQqStGWg"
+      "link": "https://www.craigslist.org/view/d/nanaimo-south-selby-st-downtown/bao3igcsDfqyorsSR7YoAf"
     },
     {
       "address": "Nanaimo",
@@ -100,18 +114,18 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-suite-in-central/x1jz6FHS9phB6AmymKHhgc"
     },
     {
+      "address": "620 Pine St",
+      "size": "1 Bedroom",
+      "price": "$1,400",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-pet-friendly-bed-bath-with/vxqigWzWSeoB3RDQqStGWg"
+    },
+    {
       "address": "gulfview dr near tiky way",
       "size": "1 Bedroom",
       "price": "$1,400",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-br-sqft-quiet-private-suite-in/kgQMv9LqxPj6roQDbEeVYu"
-    },
-    {
-      "address": "901 Island Highway South",
-      "size": "1 Bedroom",
-      "price": "$1,425",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanoose-bay-901-island-highway-south-14/skRQRRjqGMij8TmGwmZw5V"
     },
     {
       "address": "Nanaimo",
@@ -142,6 +156,27 @@
       "link": "https://www.craigslist.org/view/d/youbou-bed-bath-d-newly-renovated/xsHVc8SFKgpEBiyds38p4H"
     },
     {
+      "address": "2342 east wellington road",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-one-bedroom-one-bathroom-in/eEW318YMbuQBKv1gFkuqeu"
+    },
+    {
+      "address": "Ladysmith",
+      "size": "2 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/ladysmith-bedroom-suite-seaview-manor/iMkXYd2Ki5PjD96KwW1RCL"
+    },
+    {
+      "address": "Lake Cowichan",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
+    },
+    {
       "address": "Nanaimo",
       "size": "2 Bedroom",
       "price": "$1,500",
@@ -161,20 +196,6 @@
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-fully-detached-private-bedroom/wRxXXWg987WzKc69PEqQCK"
-    },
-    {
-      "address": "Ladysmith",
-      "size": "2 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/ladysmith-bedroom-suite-seaview-manor/iMkXYd2Ki5PjD96KwW1RCL"
-    },
-    {
-      "address": "Lake Cowichan",
-      "size": "1 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
     }
   ],
   "error": "",
