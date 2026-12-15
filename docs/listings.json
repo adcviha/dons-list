@@ -1,19 +1,12 @@
 {
-  "last_updated": "2026-12-12T07:07:11.882477+00:00",
+  "last_updated": "2026-12-15T11:25:17.836235+00:00",
   "listings": [
-    {
-      "address": "Duncan",
-      "size": "1 Bedroom",
-      "price": "$495",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/central-island-weekly-rentals-495/urgdmAynivj89Y5tGyYoZW"
-    },
     {
       "address": "2520 Alexander St",
       "size": "2 Bedroom",
       "price": "$600",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/h3vDzbx6dFLbaeYAkrokAr"
+      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/b9yNTGN5fvWWER7NuUyd6d"
     },
     {
       "address": "5 - 6901 Island Hwy W near Bowser Rd",
@@ -65,6 +58,27 @@
       "link": "https://www.craigslist.org/view/d/sechelt-one-bedroom-suite-for-rent/9F5sNXuNaHmJXXTFyouDpC"
     },
     {
+      "address": "Nanaimo, BC",
+      "size": "1 Bedroom",
+      "price": "$1,200",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-north-spacious-charming-one/2arr99ddV3NGpDscewgWDL"
+    },
+    {
+      "address": "Nanaimo, BC",
+      "size": "1 Bedroom",
+      "price": "$1,200",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-north-bedroom-home/kM7S7x8SfvWF5RuVTNRehx"
+    },
+    {
+      "address": "Nanaimo, BC",
+      "size": "1 Bedroom",
+      "price": "$1,200",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-north-charming-one-bedroom-home/ohFjmmPMsS6SMw8vTmpRY1"
+    },
+    {
       "address": "Nanaimo",
       "size": "1 Bedroom",
       "price": "$1,234",
@@ -93,25 +107,11 @@
       "link": "https://www.craigslist.org/view/d/qualicum-beach-cozy-beach-front-trailer/kBaCnPSo3fd53uqCa9S3Jx"
     },
     {
-      "address": "Port Alberni",
-      "size": "1 Bedroom",
-      "price": "$1,375",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/port-alberni-one-bedroom-suite-in-port/fLmfMaariyAEhDrGw7vbh1"
-    },
-    {
       "address": "531 Selby St, Nanaimo",
       "size": "1 Bedroom",
       "price": "$1,395",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-south-selby-st-downtown/bao3igcsDfqyorsSR7YoAf"
-    },
-    {
-      "address": "Nanaimo",
-      "size": "1 Bedroom",
-      "price": "$1,400",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-suite-in-central/x1jz6FHS9phB6AmymKHhgc"
     },
     {
       "address": "620 Pine St",
@@ -136,13 +136,6 @@
     },
     {
       "address": "Nanaimo",
-      "size": "1 Bedroom",
-      "price": "$1,450",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-3442b-littleford-rd/61xwfjNb5C8dAPCsE1gm5H"
-    },
-    {
-      "address": "Nanaimo",
       "size": "0 Bedroom",
       "price": "$1,450",
       "contact": "Reply via Craigslist",
@@ -156,18 +149,25 @@
       "link": "https://www.craigslist.org/view/d/youbou-bed-bath-d-newly-renovated/xsHVc8SFKgpEBiyds38p4H"
     },
     {
-      "address": "2342 east wellington road",
+      "address": "Nanaimo",
       "size": "1 Bedroom",
-      "price": "$1,500",
+      "price": "$1,450",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-one-bedroom-one-bathroom-in/eEW318YMbuQBKv1gFkuqeu"
+      "link": "https://www.craigslist.org/view/d/nanaimo-3442b-littleford-rd/61xwfjNb5C8dAPCsE1gm5H"
     },
     {
-      "address": "Ladysmith",
+      "address": "3553 3rd. Ave",
       "size": "2 Bedroom",
       "price": "$1,500",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/ladysmith-bedroom-suite-seaview-manor/iMkXYd2Ki5PjD96KwW1RCL"
+      "link": "https://www.craigslist.org/view/d/port-alberni-two-bedroom-unit/ssutYw7cbvX5iyAidfbZsb"
+    },
+    {
+      "address": "qualicum beach",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/qualicum-beach-bd-garden-level-suite/knJM2bgtNRhm5dHiGmXJCB"
     },
     {
       "address": "Lake Cowichan",
@@ -178,17 +178,24 @@
     },
     {
       "address": "Nanaimo",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/cedar-beautiful-bedroom-suite-south/g8v3y3nRVwMbt4LcGwNtje"
+    },
+    {
+      "address": "Ladysmith",
+      "size": "2 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/ladysmith-bedroom-suite-seaview-manor/iMkXYd2Ki5PjD96KwW1RCL"
+    },
+    {
+      "address": "Nanaimo",
       "size": "2 Bedroom",
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-house-shared-with/96iBADGj1UFWMrt9XRt4MF"
-    },
-    {
-      "address": "6th ave near Burde",
-      "size": "1 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/port-alberni-small-house-fenced-yardshop/tqYZFSHBKdMpLbVfQL6U97"
     },
     {
       "address": "Nanaimo",
