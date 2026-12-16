@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-15T11:25:17.836235+00:00",
+  "last_updated": "2026-12-16T22:15:17.343162+00:00",
   "listings": [
     {
       "address": "2520 Alexander St",
       "size": "2 Bedroom",
       "price": "$600",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/b9yNTGN5fvWWER7NuUyd6d"
+      "link": "https://www.craigslist.org/view/d/duncan-fully-furnished-condos-available/h3vDzbx6dFLbaeYAkrokAr"
     },
     {
       "address": "5 - 6901 Island Hwy W near Bowser Rd",
@@ -51,11 +51,11 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-south-901-island-highway-south/sN3zNS8Q7LRt4wQaiQqKnu"
     },
     {
-      "address": "Sechelt",
+      "address": "2556 Dingwall st",
       "size": "1 Bedroom",
-      "price": "$1,150",
+      "price": "$1,200",
       "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/sechelt-one-bedroom-suite-for-rent/9F5sNXuNaHmJXXTFyouDpC"
+      "link": "https://www.craigslist.org/view/d/duncan-bedroom-suite-in-55-sm-pet/54g8UDEHtVsN9P5TAtRVgD"
     },
     {
       "address": "Nanaimo, BC",
@@ -135,6 +135,13 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-newer-apts-in-suite-laundry/owktmrYhp9BMdaVF5S1ZGZ"
     },
     {
+      "address": "2269 Dick Avenue",
+      "size": "1 Bedroom",
+      "price": "$1,450",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-2269-dick-avenue-lower/7qieSg2SRBG6UAbcLgfGnk"
+    },
+    {
       "address": "Nanaimo",
       "size": "0 Bedroom",
       "price": "$1,450",
@@ -156,6 +163,13 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-3442b-littleford-rd/61xwfjNb5C8dAPCsE1gm5H"
     },
     {
+      "address": "Lake Cowichan",
+      "size": "1 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
+    },
+    {
       "address": "3553 3rd. Ave",
       "size": "2 Bedroom",
       "price": "$1,500",
@@ -168,13 +182,6 @@
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/qualicum-beach-bd-garden-level-suite/knJM2bgtNRhm5dHiGmXJCB"
-    },
-    {
-      "address": "Lake Cowichan",
-      "size": "1 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
     },
     {
       "address": "Nanaimo",
