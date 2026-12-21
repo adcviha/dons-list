@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T18:50:47.536341+00:00",
+  "last_updated": "2026-12-21T22:05:56.089079+00:00",
   "listings": [
     {
       "address": "2520 Alexander St",
@@ -14,20 +14,6 @@
       "price": "$750",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/bowser-full-time-rv-site-in-bowser/a1KZawf7jofZRmuZnyxEBL"
-    },
-    {
-      "address": "Wakesaih Ave near Bowen road",
-      "size": "1 Bedroom",
-      "price": "$850",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-room-for-rent-near-viu/b4mFcC8eU44UR3VdtscVwq"
-    },
-    {
-      "address": "643 Lambert Avenue",
-      "size": "1 Bedroom",
-      "price": "$975",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-643-lambert-avenue-jasper/171XHfx6MGLsfjCQUQansK"
     },
     {
       "address": "Nanaimo",
@@ -79,13 +65,6 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-north-charming-one-bedroom-home/ohFjmmPMsS6SMw8vTmpRY1"
     },
     {
-      "address": "Nanaimo",
-      "size": "1 Bedroom",
-      "price": "$1,234",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/duncan-police-warn-about-rental-scam-ads/gaPEswQPn5tsPvZScuBezf"
-    },
-    {
       "address": "Prideaux near Comox",
       "size": "1 Bedroom",
       "price": "$1,270",
@@ -135,18 +114,18 @@
       "link": "https://www.craigslist.org/view/d/nanaimo-newer-apts-in-suite-laundry/owktmrYhp9BMdaVF5S1ZGZ"
     },
     {
-      "address": "Nanaimo",
-      "size": "0 Bedroom",
-      "price": "$1,450",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-central-new-studio-suite/7v2GuU5PPHuA6jDEm1M1VH"
-    },
-    {
       "address": "2269 Dick Avenue",
       "size": "1 Bedroom",
       "price": "$1,450",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/nanaimo-2269-dick-avenue-lower/7qieSg2SRBG6UAbcLgfGnk"
+    },
+    {
+      "address": "Nanaimo",
+      "size": "0 Bedroom",
+      "price": "$1,450",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-central-new-studio-suite/7v2GuU5PPHuA6jDEm1M1VH"
     },
     {
       "address": "Youbou",
@@ -163,6 +142,13 @@
       "link": "https://www.craigslist.org/view/d/central-island-bedroom-suite-in-lake/uLHZR5TzCC9M8gsSLeRxrF"
     },
     {
+      "address": "Nanaimo",
+      "size": "2 Bedroom",
+      "price": "$1,500",
+      "contact": "Reply via Craigslist",
+      "link": "https://www.craigslist.org/view/d/nanaimo-5558-kenwill-drive-bed-lower/2JynnqNa1ws7vsxSRFmAQu"
+    },
+    {
       "address": "3553 3rd. Ave",
       "size": "2 Bedroom",
       "price": "$1,500",
@@ -175,20 +161,6 @@
       "price": "$1,500",
       "contact": "Reply via Craigslist",
       "link": "https://www.craigslist.org/view/d/cedar-beautiful-bedroom-suite-south/g8v3y3nRVwMbt4LcGwNtje"
-    },
-    {
-      "address": "Nanaimo",
-      "size": "2 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-south-bedroom-house-shared-with/96iBADGj1UFWMrt9XRt4MF"
-    },
-    {
-      "address": "Nanaimo",
-      "size": "1 Bedroom",
-      "price": "$1,500",
-      "contact": "Reply via Craigslist",
-      "link": "https://www.craigslist.org/view/d/nanaimo-fully-detached-private-bedroom/wRxXXWg987WzKc69PEqQCK"
     }
   ],
   "error": "",
